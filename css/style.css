@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "poppins",sans-serif;
+}
+
+html,body{
+    display: grid;
+    height: 100%;
+    place-items: center;
+    background: black;
+}
+
+.botton a{
+    display: block;
+    height: 80px;
+    height: 60px;
+    background: linear-gradient(115deg, #4fcf70, #fad648, #a767e5, #12bcfe, #44ce7b);
+    text-align: end;
+    border-radius: 10px;
+    place-items: center;
+}
+.botton a span{
+    height: 88%;
+    width: 96%;
+    background:#111;
+    display: flexbox;
+    
+    top: 50%;
+    left: 50%;
+    transform: translate(0%,-0%);
+    border-radius: 10px;
+    line-height: 62px;
+    color: #f5f5f5 ;
+    font-size: 30px;
+
+
+}
